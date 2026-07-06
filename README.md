@@ -2,7 +2,7 @@
 
 A minimal, production-correct session authentication scaffold for Next.js 16. Built from scratch with server actions, signed JWT cookies, bcrypt, and raw Postgres. No auth library. No ORM. No magic. Just the wiring.
 
-**Live demo:** [nextjs-16-auth-scaffold.shubhra.dev](nextjs-16-auth-scaffold-seven.vercel.app)
+**Live demo:** [auth-scaffold.shubhra.dev](https://auth-scaffold.shubhra.dev)
 
 **Need OAuth, email verification, roles, and an admin panel?** See the [Next.js 16 Auth Kit](https://shubhra.dev/products/nextjs-16-auth-kit), which builds on the same session model this scaffold uses.
 
